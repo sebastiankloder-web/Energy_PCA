@@ -138,9 +138,6 @@ print("\n=== EXPLAINED VARIANCE ===")
 display(variance_df)
 print(f"Total variance explained by the first 3 components: {cumulative_var_ratio[2] * 100:.2f}%")
 
-import zipfile
-from google.colab import files
-
 # --- GRAPH A (Primary): Eigenvector Loadings Across All Stocks on One Graph ---
 fig, ax = plt.subplots(figsize=(13, 6))
 stock_idx = np.arange(N)
